@@ -1,0 +1,7 @@
+.venv/
+data/
+__pycache__/
+*.pt
+# Ders şablonları ve öğrenci bilgisi içeren rapor
+*.docx
+~$*

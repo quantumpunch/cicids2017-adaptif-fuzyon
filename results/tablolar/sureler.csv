@@ -1,0 +1,10 @@
+﻿yontem,donusum_ms,egitim_sn,tahmin_sn
+LightGBM,,10.6613,0.1484
+CatBoost,,133.0562,0.0297
+RGB + ResNet18,2.0559,807.5581,0.8460
+GAF + ResNet18,17.3944,864.4617,0.8795
+RP + ResNet18,13.0686,857.8205,0.8788
+Concatenation Fusion,31.9518,2485.2161,2.5785
+Equal Weight Fusion,31.9518,2504.7510,2.6068
+Adaptive Fusion (temel),31.9518,2568.9892,2.6101
+Adaptive Fusion (dengeli),31.9518,2445.9329,2.5107

@@ -1,0 +1,14 @@
+﻿sinif,alt,tahmin,pencere
+Normal,BENIGN,DoS,145
+DoS,DoS Hulk,Normal,49
+PortScan,PortScan,Normal,13
+Normal,BENIGN,PortScan,8
+Normal,BENIGN,Web Attack,8
+DDoS,DDoS,Normal,3
+Botnet,Bot,Normal,2
+Brute Force,FTP-Patator,Normal,2
+Brute Force,SSH-Patator,Normal,1
+Normal,BENIGN,DDoS,1
+DoS,DoS slowloris,Normal,1
+DoS,DoS Slowhttptest,Normal,1
+DoS,DoS Hulk,PortScan,1

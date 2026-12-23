@@ -1,0 +1,78 @@
+eps 0.05 0.6418037367569919 200
+eps 0.1 0.7182295625841096 175
+eps 0.2 0.6748293417848561 174
+{
+ "adaylar": {
+  "0.05": 0.6418037367569919,
+  "0.1": 0.7182295625841096,
+  "0.2": 0.6748293417848561
+ },
+ "secilen": 0.1
+}17:18 ikili_RGB_t42 {'dogrulama_macro_f1': 0.9984, 'accuracy': 0.9826, 'macro_f1': 0.9774, 'fpr': 0.0183} epoch 26 831 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.97)}
+17:32 coklu_RGB_t42 {'dogrulama_macro_f1': 0.9791, 'accuracy': 0.9802, 'macro_f1': 0.946, 'fpr': 0.0246} epoch 11 808 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.93), 'PortScan': np.float64(1.0), 'Botnet': np.float64(0.88), 'Brute Force': np.float64(0.99), 'Web Attack': np.float64(0.84)}
+17:46 ikili_GAF_t42 {'dogrulama_macro_f1': 0.9683, 'accuracy': 0.913, 'macro_f1': 0.8888, 'fpr': 0.0732} epoch 24 875 sn {'Normal': np.float64(0.94), 'Saldırı': np.float64(0.84)}
+18:01 coklu_GAF_t42 {'dogrulama_macro_f1': 0.9491, 'accuracy': 0.9137, 'macro_f1': 0.8402, 'fpr': 0.0852} epoch 30 864 sn {'Normal': np.float64(0.94), 'DDoS': np.float64(0.95), 'DoS': np.float64(0.89), 'PortScan': np.float64(0.71), 'Botnet': np.float64(0.74), 'Brute Force': np.float64(0.78), 'Web Attack': np.float64(0.86)}
+18:15 ikili_RP_t42 {'dogrulama_macro_f1': 0.9446, 'accuracy': 0.8924, 'macro_f1': 0.86, 'fpr': 0.077} epoch 5 861 sn {'Normal': np.float64(0.93), 'Saldırı': np.float64(0.79)}
+18:30 coklu_RP_t42 {'dogrulama_macro_f1': 0.8291, 'accuracy': 0.8728, 'macro_f1': 0.7488, 'fpr': 0.0793} epoch 30 858 sn {'Normal': np.float64(0.92), 'DDoS': np.float64(0.75), 'DoS': np.float64(0.63), 'PortScan': np.float64(0.85), 'Botnet': np.float64(0.48), 'Brute Force': np.float64(0.67), 'Web Attack': np.float64(0.95)}
+19:11 ikili_Concat_t42 {'dogrulama_macro_f1': 0.9977, 'accuracy': 0.9697, 'macro_f1': 0.9594, 'fpr': 0.0095} epoch 23 2478 sn {'Normal': np.float64(0.98), 'Saldırı': np.float64(0.94)}
+19:52 coklu_Concat_t42 {'dogrulama_macro_f1': 0.9762, 'accuracy': 0.9914, 'macro_f1': 0.9403, 'fpr': 0.0017} epoch 19 2485 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.97), 'PortScan': np.float64(1.0), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(0.97), 'Web Attack': np.float64(0.83)}
+20:34 ikili_Equal_t42 {'dogrulama_macro_f1': 0.9982, 'accuracy': 0.9709, 'macro_f1': 0.962, 'fpr': 0.0228} epoch 11 2490 sn {'Normal': np.float64(0.98), 'Saldırı': np.float64(0.94)}
+21:16 coklu_Equal_t42 {'dogrulama_macro_f1': 0.9776, 'accuracy': 0.9901, 'macro_f1': 0.9337, 'fpr': 0.0077} epoch 24 2505 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.98), 'PortScan': np.float64(0.98), 'Botnet': np.float64(0.78), 'Brute Force': np.float64(0.94), 'Web Attack': np.float64(0.86)}
+21:59 ikili_Adaptive_t42 {'dogrulama_macro_f1': 0.9991, 'accuracy': 0.9969, 'macro_f1': 0.9959, 'fpr': 0.0005} epoch 26 2557 sn {'Normal': np.float64(1.0), 'Saldırı': np.float64(0.99)}
+22:42 coklu_Adaptive_t42 {'dogrulama_macro_f1': 0.978, 'accuracy': 0.9801, 'macro_f1': 0.9326, 'fpr': 0.021} epoch 28 2569 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.96), 'PortScan': np.float64(0.94), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(0.96), 'Web Attack': np.float64(0.86)}
+
+ent 0.01 0.9234 [[0.586, 0.213, 0.201], [0.469, 0.259, 0.272], [0.409, 0.284, 0.307], [0.393, 0.294, 0.312]] 378 sn
+ent 0.03 0.922 [[0.392, 0.286, 0.321], [0.364, 0.3, 0.337], [0.352, 0.332, 0.316], [0.372, 0.296, 0.332]] 347 sn
+ent 0.1 0.9378 [[0.348, 0.339, 0.313], [0.354, 0.323, 0.323], [0.341, 0.332, 0.328], [0.333, 0.336, 0.331]] 349 sn
+01:04 coklu_AdaptiveE_t42 {'dogrulama_macro_f1': 0.9773, 'accuracy': 0.9765, 'macro_f1': 0.9375, 'fpr': 0.0218} epoch 18 2446 sn {'Normal': np.float64(0.98), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.92), 'PortScan': np.float64(0.98), 'Botnet': np.float64(0.88), 'Brute Force': np.float64(0.98), 'Web Attack': np.float64(0.83)}
+01:48 ikili_AdaptiveE_t42 {'dogrulama_macro_f1': 0.9987, 'accuracy': 0.9919, 'macro_f1': 0.9894, 'fpr': 0.0083} epoch 27 2613 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.98)}
+02:18 coklu_RGB+GAF_t42 {'dogrulama_macro_f1': 0.9777, 'accuracy': 0.9871, 'macro_f1': 0.9322, 'fpr': 0.0074} epoch 28 1794 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.96), 'PortScan': np.float64(0.99), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(0.97), 'Web Attack': np.float64(0.79)}
+02:48 ikili_RGB+GAF_t42 {'dogrulama_macro_f1': 0.9983, 'accuracy': 0.9798, 'macro_f1': 0.9739, 'fpr': 0.0218} epoch 30 1789 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.96)}
+03:18 coklu_RGB+RP_t42 {'dogrulama_macro_f1': 0.981, 'accuracy': 0.9765, 'macro_f1': 0.9373, 'fpr': 0.0274} epoch 17 1793 sn {'Normal': np.float64(0.98), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.92), 'PortScan': np.float64(0.99), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(0.99), 'Web Attack': np.float64(0.86)}
+03:48 ikili_RGB+RP_t42 {'dogrulama_macro_f1': 0.9981, 'accuracy': 0.9601, 'macro_f1': 0.9459, 'fpr': 0.0106} epoch 11 1785 sn {'Normal': np.float64(0.97), 'Saldırı': np.float64(0.92)}
+04:19 coklu_GAF+RP_t42 {'dogrulama_macro_f1': 0.9428, 'accuracy': 0.8967, 'macro_f1': 0.8415, 'fpr': 0.0971} epoch 23 1849 sn {'Normal': np.float64(0.93), 'DDoS': np.float64(0.98), 'DoS': np.float64(0.84), 'PortScan': np.float64(0.66), 'Botnet': np.float64(0.78), 'Brute Force': np.float64(0.79), 'Web Attack': np.float64(0.9)}
+04:50 ikili_GAF+RP_t42 {'dogrulama_macro_f1': 0.958, 'accuracy': 0.9042, 'macro_f1': 0.8811, 'fpr': 0.0961} epoch 28 1840 sn {'Normal': np.float64(0.93), 'Saldırı': np.float64(0.83)}
+05:04 coklu_RGB_t43 {'dogrulama_macro_f1': 0.9771, 'accuracy': 0.9746, 'macro_f1': 0.937, 'fpr': 0.0286} epoch 29 839 sn {'Normal': np.float64(0.98), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.9), 'PortScan': np.float64(1.0), 'Botnet': np.float64(0.88), 'Brute Force': np.float64(0.97), 'Web Attack': np.float64(0.83)}
+05:18 coklu_RGB_t44 {'dogrulama_macro_f1': 0.9709, 'accuracy': 0.9917, 'macro_f1': 0.9364, 'fpr': 0.0077} epoch 19 844 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.97), 'PortScan': np.float64(1.0), 'Botnet': np.float64(0.8), 'Brute Force': np.float64(0.97), 'Web Attack': np.float64(0.83)}
+06:02 coklu_AdaptiveE_t43 {'dogrulama_macro_f1': 0.975, 'accuracy': 0.9699, 'macro_f1': 0.925, 'fpr': 0.0171} epoch 26 2605 sn {'Normal': np.float64(0.98), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.88), 'PortScan': np.float64(0.99), 'Botnet': np.float64(0.78), 'Brute Force': np.float64(0.97), 'Web Attack': np.float64(0.88)}
+06:46 coklu_AdaptiveE_t44 {'dogrulama_macro_f1': 0.9802, 'accuracy': 0.9785, 'macro_f1': 0.9439, 'fpr': 0.025} epoch 18 2622 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.92), 'PortScan': np.float64(1.0), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(1.0), 'Web Attack': np.float64(0.88)}
+07:28 coklu_Equal_t43 {'dogrulama_macro_f1': 0.9792, 'accuracy': 0.9763, 'macro_f1': 0.9432, 'fpr': 0.0066} epoch 26 2497 sn {'Normal': np.float64(0.98), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.9), 'PortScan': np.float64(0.99), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(1.0), 'Web Attack': np.float64(0.9)}
+08:09 coklu_Equal_t44 {'dogrulama_macro_f1': 0.9639, 'accuracy': 0.9859, 'macro_f1': 0.9353, 'fpr': 0.0138} epoch 25 2487 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.95), 'PortScan': np.float64(0.99), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(1.0), 'Web Attack': np.float64(0.79)}
+08:24 ikili_RGB_t43 {'dogrulama_macro_f1': 0.9985, 'accuracy': 0.9647, 'macro_f1': 0.952, 'fpr': 0.0064} epoch 19 844 sn {'Normal': np.float64(0.98), 'Saldırı': np.float64(0.93)}
+08:38 ikili_RGB_t44 {'dogrulama_macro_f1': 0.9982, 'accuracy': 0.9838, 'macro_f1': 0.9784, 'fpr': 0.0032} epoch 29 842 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.97)}
+09:20 coklu_Concat_t43 {'dogrulama_macro_f1': 0.9768, 'accuracy': 0.9853, 'macro_f1': 0.9368, 'fpr': 0.0142} epoch 30 2506 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.95), 'PortScan': np.float64(0.99), 'Botnet': np.float64(0.78), 'Brute Force': np.float64(0.99), 'Web Attack': np.float64(0.86)}
+ATLANDI (süre): 44 coklu Concat
+ATLANDI (süre): 43 coklu Adaptive
+ATLANDI (süre): 44 coklu Adaptive
+ATLANDI (süre): 43 ikili AdaptiveE
+ATLANDI (süre): 44 ikili AdaptiveE
+ATLANDI (süre): 43 ikili Equal
+ATLANDI (süre): 44 ikili Equal
+ATLANDI (süre): 43 ikili Concat
+ATLANDI (süre): 44 ikili Concat
+ATLANDI (süre): 43 ikili Adaptive
+ATLANDI (süre): 44 ikili Adaptive
+TAMAM Sun Dec 20 09:20:16 TSS 2026
+BASLA 00:27 43 ikili AdaptiveE
+01:11 ikili_AdaptiveE_t43 {'dogrulama_macro_f1': 0.9985, 'accuracy': 0.9929, 'macro_f1': 0.9907, 'fpr': 0.0062} epoch 24 2639 sn {'Normal': np.float64(1.0), 'Saldırı': np.float64(0.99)}
+BASLA 01:11 44 ikili AdaptiveE
+01:56 ikili_AdaptiveE_t44 {'dogrulama_macro_f1': 0.9981, 'accuracy': 0.98, 'macro_f1': 0.9742, 'fpr': 0.0234} epoch 17 2686 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.96)}
+BASLA 01:56 43 ikili Equal
+02:39 ikili_Equal_t43 {'dogrulama_macro_f1': 0.9978, 'accuracy': 0.9751, 'macro_f1': 0.9675, 'fpr': 0.0193} epoch 24 2556 sn {'Normal': np.float64(0.98), 'Saldırı': np.float64(0.95)}
+BASLA 02:39 44 ikili Equal
+03:22 ikili_Equal_t44 {'dogrulama_macro_f1': 0.9988, 'accuracy': 0.9843, 'macro_f1': 0.9793, 'fpr': 0.0082} epoch 30 2568 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.97)}
+BASLA 03:22 43 ikili Concat
+04:05 ikili_Concat_t43 {'dogrulama_macro_f1': 0.9975, 'accuracy': 0.9882, 'macro_f1': 0.9846, 'fpr': 0.0128} epoch 25 2538 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.98)}
+BASLA 04:05 44 ikili Concat
+04:47 ikili_Concat_t44 {'dogrulama_macro_f1': 0.9987, 'accuracy': 0.9816, 'macro_f1': 0.976, 'fpr': 0.0148} epoch 19 2547 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.96)}
+BASLA 04:47 44 coklu Concat
+05:30 coklu_Concat_t44 {'dogrulama_macro_f1': 0.9718, 'accuracy': 0.9905, 'macro_f1': 0.9498, 'fpr': 0.0059} epoch 27 2566 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(0.97), 'DoS': np.float64(0.98), 'PortScan': np.float64(1.0), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(1.0), 'Web Attack': np.float64(0.88)}
+BASLA 05:30 43 ikili Adaptive
+06:15 ikili_Adaptive_t43 {'dogrulama_macro_f1': 0.9986, 'accuracy': 0.9712, 'macro_f1': 0.9628, 'fpr': 0.0279} epoch 13 2628 sn {'Normal': np.float64(0.98), 'Saldırı': np.float64(0.95)}
+BASLA 06:15 44 ikili Adaptive
+06:58 ikili_Adaptive_t44 {'dogrulama_macro_f1': 0.9988, 'accuracy': 0.9903, 'macro_f1': 0.9873, 'fpr': 0.0069} epoch 24 2625 sn {'Normal': np.float64(0.99), 'Saldırı': np.float64(0.98)}
+BASLA 06:58 43 coklu Adaptive
+07:42 coklu_Adaptive_t43 {'dogrulama_macro_f1': 0.9771, 'accuracy': 0.9623, 'macro_f1': 0.934, 'fpr': 0.0191} epoch 20 2619 sn {'Normal': np.float64(0.97), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.84), 'PortScan': np.float64(1.0), 'Botnet': np.float64(0.88), 'Brute Force': np.float64(0.97), 'Web Attack': np.float64(0.88)}
+BASLA 07:42 44 coklu Adaptive
+08:26 coklu_Adaptive_t44 {'dogrulama_macro_f1': 0.9761, 'accuracy': 0.9781, 'macro_f1': 0.9309, 'fpr': 0.0133} epoch 22 2617 sn {'Normal': np.float64(0.99), 'DDoS': np.float64(1.0), 'DoS': np.float64(0.91), 'PortScan': np.float64(1.0), 'Botnet': np.float64(0.82), 'Brute Force': np.float64(0.97), 'Web Attack': np.float64(0.83)}
+TAMAM2 Mon Dec 21 08:26:41 TSS 2026

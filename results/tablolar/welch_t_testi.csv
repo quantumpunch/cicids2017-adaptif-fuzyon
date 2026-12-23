@@ -1,0 +1,7 @@
+﻿gorev,onerilen,karsilastirilan,fark,p
+ikili,Adaptive Fusion (dengeli),RGB + ResNet18,0.0155,0.2151
+ikili,Adaptive Fusion (dengeli),Concatenation Fusion,0.0115,0.2835
+ikili,Adaptive Fusion (dengeli),Equal Weight Fusion,0.0152,0.1077
+coklu,Adaptive Fusion (dengeli),RGB + ResNet18,-0.0043,0.5422
+coklu,Adaptive Fusion (dengeli),Concatenation Fusion,-0.0068,0.3785
+coklu,Adaptive Fusion (dengeli),Equal Weight Fusion,-0.0019,0.7785

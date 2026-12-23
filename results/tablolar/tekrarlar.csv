@@ -1,0 +1,15 @@
+﻿gorev,yontem,egitim,ortalama,std,en_dusuk,en_yuksek
+ikili,LightGBM,3,0.9958,0.0000,0.9958,0.9958
+ikili,CatBoost,3,0.9626,0.0215,0.9386,0.9799
+ikili,RGB + ResNet18,3,0.9693,0.0150,0.9520,0.9784
+ikili,Concatenation Fusion,3,0.9733,0.0128,0.9594,0.9846
+ikili,Equal Weight Fusion,3,0.9696,0.0088,0.9620,0.9793
+ikili,Adaptive Fusion (temel),3,0.9820,0.0172,0.9628,0.9959
+ikili,Adaptive Fusion (dengeli),3,0.9848,0.0092,0.9742,0.9907
+coklu,LightGBM,3,0.9364,0.0000,0.9364,0.9364
+coklu,CatBoost,3,0.9595,0.0030,0.9570,0.9629
+coklu,RGB + ResNet18,3,0.9398,0.0054,0.9364,0.9460
+coklu,Concatenation Fusion,3,0.9423,0.0067,0.9368,0.9498
+coklu,Equal Weight Fusion,3,0.9374,0.0051,0.9337,0.9432
+coklu,Adaptive Fusion (temel),3,0.9325,0.0015,0.9309,0.9340
+coklu,Adaptive Fusion (dengeli),3,0.9355,0.0096,0.9250,0.9439
